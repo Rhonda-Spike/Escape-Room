@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Character encoding and mobile screen settings -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page title shown in the browser tab -->
+    <title>Crew Quarters — Starfall Station</title>
+
+    <!-- Link to the shared CSS stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<!-- Header with the station name and room status -->
+<header class="site-header">
+    <p class="station-label">STARFALL STATION · EMERGENCY SYSTEM</p>
+    <h1>Crew Quarters</h1>
+    <p class="system-status">ROOM 02 — CREW DECK</p>
+</header>
+
+<!-- Main content introducing the room and its mission -->
+<main>
+    <section class="intro-panel" aria-labelledby="room-title">
+        <p class="eyebrow">SECOND ROOM · CREW QUARTERS</p>
+        <h2 id="room-title">Find a way to the laboratory</h2>
+
+        <!-- Story setup for the room -->
+        <p>
+            You step through the airlock into the crew quarters. Personal
+            belongings are scattered across the room, and the laboratory door
+            is sealed.
+        </p>
+        <p>
+            A terminal beside the door says that three security checks must be
+            completed before it will unlock.
+        </p>
+
+        <!-- Room objective -->
+        <div class="mission-goal">
+            <h3>Your goal</h3>
+            <p>Complete all three tasks in order to open the laboratory door.</p>
+        </div>
+
+        <!-- Ordered list of the required tasks -->
+        <section class="task-list" aria-labelledby="tasks-title">
+            <h3 id="tasks-title">Crew Quarters checklist</h3>
+            <ol>
+                <li>
+                    <strong>Search the crew lockers.</strong>
+                    Find the note left by the missing engineer.
+                </li>
+                <li>
+                    <strong>Decode the engineer’s note.</strong>
+                    Use its clue to identify the correct locker number.
+                </li>
+                <li>
+                    <strong>Unlock the laboratory door.</strong>
+                    Enter the locker number at the security terminal.
+                </li>
+            </ol>
+        </section>
+
+        <!-- Link to the first task in this room -->
+        <a class="button" href="crew-task-1.html">Begin the Crew Quarters tasks</a>
+
+        <!-- Link back to the previous room -->
+        <p>
+            <a href="airlock-task3.html">Return to the Airlock</a>
+        </p>
+    </section>
+</main>
+
+<!-- Page footer -->
+<footer class="site-footer">
+    <p>STARFALL STATION · CREW ACCESS ONLY</p>
+</footer>
+</body>
+</html>

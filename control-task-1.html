@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 1: Restore Navigation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+    <p class="station-label">STARFALL STATION · EMERGENCY SYSTEM</p>
+    <h1>The Control Room</h1>
+    <p class="system-status">TASK 1 OF 3 — RESTORE NAVIGATION</p>
+</header>
+
+<main>
+    <section class="intro-panel" aria-labelledby="task-title">
+        <p class="eyebrow">CONTROL ROOM · TASK 1</p>
+        <h2 id="task-title">Select a safe destination</h2>
+        <p>The navigation screen lists three possible destinations.</p>
+
+        <div class="mission-goal">
+            <h3>Navigation note</h3>
+            <p>“The safe route is the closest destination with a breathable atmosphere.”</p>
+            <p>Moon A: 2 days, no atmosphere · Moon B: 3 days, breathable · Moon C: 5 days, breathable</p>
+        </div>
+
+        <section class="task-list" aria-labelledby="choice-title">
+            <h3 id="choice-title">Which destination is safest?</h3>
+            <nav aria-label="Destination choices">
+                <ul>
+                    <li><a class="button" href="control-wrong-answer.html">Moon A</a></li>
+                    <li><a class="button" href="control-task-2.html">Moon B</a></li>
+                    <li><a class="button" href="control-wrong-answer.html">Moon C</a></li>
+                </ul>
+            </nav>
+        </section>
+
+        <p><a href="control-room.html">Return to the Control Room</a></p>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>STARFALL STATION · CREW ACCESS ONLY</p>
+</footer>
+</body>
+</html>

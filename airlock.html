@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic information about the page and its text encoding -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page title shown in the browser tab -->
+    <title>The Airlock — Starfall Station</title>
+
+    <!-- Link to the shared CSS stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<!-- Header with the station name and room status -->
+<header class="site-header">
+    <p class="station-label">STARFALL STATION - EMERGENCY SYSTEM</p>
+    <h1>The Airlock</h1>
+    <p class="system-status">ROOM 01 - EMERGENCY ENTRY</p>
+</header>
+
+<!-- Main content introducing the Airlock mission -->
+<main>
+    <section class="intro-panel" aria-labelledby="room-title">
+        <p class="eyebrow">FIRST ROOM · THE AIRLOCK</p>
+        <h2 id="room-title">Restore the emergency system</h2>
+
+        <!-- Story setup for the Airlock -->
+        <p>
+            You are trapped inside the station's airlock. The emergency lights
+            are out, the inner door is sealed, and the station is losing power.
+        </p>
+        <p>
+            A damaged panel says that three checks must be completed before the
+            Crew Quarters door will unlock.
+        </p>
+
+        <!-- Room objective -->
+        <div class="mission-goal">
+            <h3>Your goal</h3>
+            <p>Complete all three tasks in order to reach the Crew Quarters.</p>
+        </div>
+
+        <!-- Ordered list of the required Airlock tasks -->
+        <section class="task-list" aria-labelledby="tasks-title">
+            <h3 id="tasks-title">Airlock checklist</h3>
+            <ol>
+                <li>
+                    <strong>Restore the emergency lights.</strong>
+                    Find and activate the backup power switch.
+                </li>
+                <li>
+                    <strong>Decode the warning panel.</strong>
+                    Use its clue to work out the airlock code.
+                </li>
+                <li>
+                    <strong>Unlock the inner door.</strong>
+                    Enter the code to open the way to the Crew Quarters.
+                </li>
+            </ol>
+        </section>
+
+        <!-- Link to the first Airlock task -->
+        <a class="button" href="airlock-task1.html">Begin the Airlock tasks</a>
+
+        <!-- Link back to the mission start page -->
+        <p>
+            <a href="index.html">Return to the mission briefing</a>
+        </p>
+    </section>
+</main>
+
+<!-- Page footer -->
+<footer class="site-footer">
+    <p>STARFALL STATION - CREW ACCESS ONLY</p>
+</footer>
+</body>
+</html>

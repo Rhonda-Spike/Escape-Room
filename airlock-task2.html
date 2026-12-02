@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Character encoding and mobile screen settings -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page title shown in the browser tab -->
+    <title>Task 2: Decode the Warning</title>
+
+    <!-- Link to the shared CSS stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<!-- Header with the station name and emergency status -->
+<header class="site-header">
+    <p class="station-label">STARFALL STATION · EMERGENCY SYSTEM</p>
+    <h1>The Airlock</h1>
+    <p class="system-status">TASK 2 OF 3 — DECODE THE WARNING</p>
+</header>
+
+<!-- Main content for the second task -->
+<main>
+    <section class="intro-panel" aria-labelledby="task-title">
+        <p class="eyebrow">AIRLOCK CHECKLIST · TASK 2</p>
+        <h2 id="task-title">Read the warning panel</h2>
+
+        <!-- Description of what happened after restoring the lights -->
+        <p>
+            The backup lights flicker on. A small warning panel beside the inner
+            door begins to glow. Its message is scrambled.
+        </p>
+
+        <!-- Puzzle clue -->
+        <div class="mission-goal">
+            <h3>Scrambled message</h3>
+            <p><strong>4 - 1 - 3 - 2</strong></p>
+            <p>
+                “Put the letters in the order shown by the numbers.”
+            </p>
+            <p class="code-clue">C · A · D · B</p>
+        </div>
+
+        <!-- Answer choices for the decoded door code -->
+        <section class="task-list" aria-labelledby="choice-title">
+            <h3 id="choice-title">What is the door code?</h3>
+
+            <nav aria-label="Code answer choices">
+                <ul>
+                    <li>
+                        <a class="button" href="airlock-task3.html">BCDA</a>
+                    </li>
+                    <li>
+                        <a class="button" href="airlock-wrong-answer.html">CABD</a>
+                    </li>
+                    <li>
+                        <a class="button" href="airlock-wrong-answer.html">DACB</a>
+                    </li>
+                </ul>
+            </nav>
+        </section>
+
+        <!-- Link back to the previous task -->
+        <p>
+            <a href="airlock-task1.html">Return to Task 1</a>
+        </p>
+    </section>
+</main>
+
+<!-- Page footer -->
+<footer class="site-footer">
+    <p>STARFALL STATION · CREW ACCESS ONLY</p>
+</footer>
+</body>
+</html>

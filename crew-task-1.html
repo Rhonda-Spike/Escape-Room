@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Character encoding and mobile screen settings -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page title shown in the browser tab -->
+    <title>Task 1: Search the Crew Lockers</title>
+
+    <!-- Link to the shared CSS stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<!-- Header with the station name and task status -->
+<header class="site-header">
+    <p class="station-label">STARFALL STATION · EMERGENCY SYSTEM</p>
+    <h1>Crew Quarters</h1>
+    <p class="system-status">TASK 1 OF 3 — SEARCH THE LOCKERS</p>
+</header>
+
+<!-- Main content for the first Crew Quarters task -->
+<main>
+    <section class="intro-panel" aria-labelledby="task-title">
+        <p class="eyebrow">CREW QUARTERS · TASK 1</p>
+        <h2 id="task-title">Find the engineer's note</h2>
+
+        <!-- Description of the room and the search -->
+        <p>
+            Dust floats through the dim room. Four crew bunks line the wall, and
+            several lockers stand beneath them. One locker door is slightly open.
+        </p>
+
+        <!-- Clue for locating the note -->
+        <div class="mission-goal">
+            <h3>Message scratched into the desk</h3>
+            <p>
+                “The engineer always kept important notes where they could be found
+                before sleep.”
+            </p>
+        </div>
+
+        <!-- Answer choices: the correct choice leads to Task 2 -->
+        <section class="task-list" aria-labelledby="choice-title">
+            <h3 id="choice-title">Where do you search?</h3>
+
+            <nav aria-label="Search choices">
+                <ul>
+                    <li>
+                        <a class="button" href="crew-task-2.html">Inside the locker</a>
+                    </li>
+                    <li>
+                        <a class="button" href="crew-wrong-answer.html">In front of the control terminal</a>
+                    </li>
+                    <li>
+                        <a class="button" href="crew-wrong-answer.html">Under the laboratory door</a>
+                    </li>
+                </ul>
+            </nav>
+        </section>
+
+        <!-- Link back to the Crew Quarters page -->
+        <p>
+            <a href="crew-quarters.html">Return to the Crew Quarters</a>
+        </p>
+    </section>
+</main>
+
+<!-- Page footer -->
+<footer class="site-footer">
+    <p>STARFALL STATION · CREW ACCESS ONLY</p>
+</footer>
+</body>
+</html>

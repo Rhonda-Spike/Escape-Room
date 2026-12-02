@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Character encoding and mobile screen settings -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page title shown in the browser tab -->
+    <title>Task 1: Restore the Lights</title>
+
+    <!-- Link to the shared CSS stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<!-- Header with the station name and emergency status -->
+<header class="site-header">
+    <p class="station-label">STARFALL STATION · EMERGENCY SYSTEM</p>
+    <h1>The Airlock</h1>
+    <p class="system-status">TASK 1 OF 3 — RESTORE THE LIGHTS</p>
+</header>
+
+<!-- Main content for the first task -->
+<main>
+    <section class="intro-panel" aria-labelledby="task-title">
+        <p class="eyebrow">AIRLOCK CHECKLIST · TASK 1</p>
+        <h2 id="task-title">Find the backup power switch</h2>
+
+        <!-- Description of the situation -->
+        <p>
+            The airlock is almost completely dark. You can hear the ventilation
+            system slowing down, and a red emergency light flashes above the door.
+        </p>
+
+        <!-- Clue for the puzzle -->
+        <div class="mission-goal">
+            <h3>Message on the wall</h3>
+            <p>
+                “The crew leaves their silent witnesses in a row.”
+            </p>
+        </div>
+
+        <!-- Answer choices: only the correct choice leads to Task 2 -->
+        <section class="task-list" aria-labelledby="choice-title">
+            <h3 id="choice-title">Where do you search?</h3>
+
+            <nav aria-label="Answer choices">
+                <ul>
+                    <li>
+                        <a class="button" href="airlock-task2.html">
+                            Below the helmet rack
+                        </a>
+                    </li>
+                    <li>
+                        <a class="button" href="airlock-wrong-answer.html">
+                            Beside the outer airlock door
+                        </a>
+                    </li>
+                    <li>
+                        <a class="button" href="airlock-wrong-answer.html">
+                            Inside the supply cabinet
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </section>
+
+        <!-- Link back to the start page -->
+        <p>
+            <a href="index.html">Return to the mission briefing</a>
+        </p>
+    </section>
+</main>
+
+<!-- Page footer -->
+<footer class="site-footer">
+    <p>STARFALL STATION · CREW ACCESS ONLY</p>
+</footer>
+</body>
+</html>

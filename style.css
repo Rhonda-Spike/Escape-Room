@@ -1,0 +1,447 @@
+@media (max-width: 600px) {
+    main {
+        width: calc(100% - 1rem);
+        margin: 1rem auto;
+    }
+
+    .intro-panel {
+        padding: 1rem;
+    }
+
+    .button {
+        display: flex;
+        width: 100%;
+    }
+}
+
+/* Import a futuristic font for headings and a readable font for body text */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700&family=Roboto+Mono:wght@400;500;600&display=swap');
+
+/* Color palette and shared settings */
+:root {
+    color-scheme: dark;
+    --background: #080d14;
+    --panel: #111a24;
+    --panel-light: #172330;
+    --border: #314252;
+    --text: #e7edf2;
+    --muted: #9aabb9;
+    --cyan: #54e6f2;
+    --red: #ff5263;
+    --green: #83f5b1;
+    --font-display: 'Orbitron', sans-serif;
+    --font-body: 'Roboto Mono', monospace;
+}
+
+/* Make element sizing predictable */
+* {
+    box-sizing: border-box;
+}
+
+/* Set the page background and default text style */
+body {
+    min-height: 100vh;
+    margin: 0;
+    color: var(--text);
+    background:
+            radial-gradient(ellipse at 50% 0%, rgba(35, 83, 106, 0.3), transparent 50%),
+            linear-gradient(rgba(7, 12, 19, 0.92), rgba(7, 12, 19, 0.98)),
+            repeating-linear-gradient(
+                    0deg,
+                    transparent 0,
+                    transparent 3px,
+                    rgba(255, 255, 255, 0.018) 4px
+            ),
+            var(--background);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Add a subtle technical grid over the background */
+body::before {
+    position: fixed;
+    z-index: -1;
+    inset: 0;
+    background-image:
+            linear-gradient(rgba(84, 230, 242, 0.035) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(84, 230, 242, 0.035) 1px, transparent 1px);
+    background-size: 42px 42px;
+    content: '';
+    pointer-events: none;
+}
+
+/* Style the station header */
+.site-header {
+    position: relative;
+    overflow: hidden;
+    padding: 2rem 1.5rem 1.8rem;
+    text-align: center;
+    background:
+            linear-gradient(180deg, rgba(20, 33, 45, 0.96), rgba(8, 13, 20, 0.72));
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 8px 35px rgba(0, 0, 0, 0.4);
+}
+
+/* Add a glowing emergency stripe beneath the header */
+.site-header::after {
+    display: block;
+    width: min(460px, 85%);
+    height: 2px;
+    margin: 1.4rem auto 0;
+    background: linear-gradient(90deg, transparent, var(--cyan), transparent);
+    box-shadow: 0 0 12px rgba(84, 230, 242, 0.7);
+    content: '';
+}
+
+/* Small station label above the main heading */
+.station-label,
+.eyebrow {
+    color: var(--cyan);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+}
+
+/* Main page and room heading */
+.site-header h1 {
+    margin: 0.4rem 0;
+    color: #f4fbff;
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 7vw, 3.8rem);
+    letter-spacing: 0.08em;
+    text-shadow: 0 0 20px rgba(84, 230, 242, 0.35);
+    text-transform: uppercase;
+}
+
+/* Emergency status line */
+.system-status {
+    margin: 0;
+    color: var(--red);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-shadow: 0 0 10px rgba(255, 82, 99, 0.45);
+}
+
+/* Center the main content on the page */
+main {
+    width: min(900px, calc(100% - 2rem));
+    margin: 3rem auto;
+}
+
+/* Main mission panel */
+.intro-panel {
+    position: relative;
+    padding: clamp(1.4rem, 5vw, 3rem);
+    overflow: hidden;
+    background:
+            linear-gradient(145deg, rgba(23, 35, 48, 0.96), rgba(12, 19, 28, 0.97));
+    border: 1px solid var(--border);
+    box-shadow:
+            0 0 0 5px rgba(22, 35, 47, 0.35),
+            0 24px 70px rgba(0, 0, 0, 0.5),
+            inset 0 0 30px rgba(84, 230, 242, 0.025);
+}
+
+/* Add small corner details to make the panel feel like a console */
+.intro-panel::before,
+.intro-panel::after {
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    border-color: var(--cyan);
+    border-style: solid;
+    content: '';
+    opacity: 0.8;
+}
+
+.intro-panel::before {
+    top: 10px;
+    left: 10px;
+    border-width: 1px 0 0 1px;
+}
+
+.intro-panel::after {
+    right: 10px;
+    bottom: 10px;
+    border-width: 0 1px 1px 0;
+}
+
+/* Style section labels */
+.eyebrow {
+    margin-top: 0;
+}
+
+/* Style headings inside the main panel */
+.intro-panel h2 {
+    margin: 0.4rem 0 1.2rem;
+    color: #f5fbff;
+    font-family: var(--font-display);
+    font-size: clamp(1.5rem, 5vw, 2.4rem);
+    line-height: 1.3;
+}
+
+/* Style smaller headings */
+.intro-panel h3 {
+    margin-top: 0;
+    color: var(--cyan);
+    font-family: var(--font-display);
+    font-size: 1rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+/* Keep paragraphs easy to read */
+.intro-panel p {
+    max-width: 72ch;
+    color: var(--text);
+}
+
+/* Highlight the goal or clue box */
+.mission-goal {
+    margin: 2rem 0;
+    padding: 1.25rem 1.5rem;
+    background: rgba(5, 12, 19, 0.72);
+    border: 1px solid rgba(84, 230, 242, 0.45);
+    border-left: 4px solid var(--cyan);
+    box-shadow: inset 0 0 20px rgba(84, 230, 242, 0.045);
+}
+
+.mission-goal p:last-child {
+    margin-bottom: 0;
+}
+
+/* Style the task checklist */
+.task-list {
+    margin: 2rem 0;
+    padding: 1.25rem 1.5rem;
+    background: rgba(5, 12, 19, 0.45);
+    border: 1px solid var(--border);
+}
+
+.task-list ol,
+.task-list ul {
+    padding-left: 1.5rem;
+}
+
+.task-list li {
+    margin: 0.75rem 0;
+    padding-left: 0.35rem;
+    color: var(--muted);
+}
+
+.task-list li::marker {
+    color: var(--cyan);
+    font-weight: 700;
+}
+
+.task-list strong {
+    color: var(--text);
+}
+
+/* Remove default list styling from answer choice menus */
+nav ul {
+    padding: 0;
+    list-style: none;
+}
+
+nav li {
+    margin: 0.8rem 0;
+}
+
+/* Make links look like interactive control-panel buttons */
+.button {
+    display: inline-flex;
+    min-height: 48px;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75rem 1.15rem;
+    color: var(--cyan);
+    background: linear-gradient(180deg, #1a2a37, #101a24);
+    border: 1px solid rgba(84, 230, 242, 0.55);
+    box-shadow:
+            inset 0 0 14px rgba(84, 230, 242, 0.06),
+            0 0 12px rgba(84, 230, 242, 0.06);
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    transition:
+            color 160ms ease,
+            background 160ms ease,
+            border-color 160ms ease,
+            box-shadow 160ms ease,
+            transform 160ms ease;
+}
+
+/* Show a brighter glow when a player points to or focuses on a button */
+.button:hover,
+.button:focus-visible {
+    color: #071116;
+    background: var(--cyan);
+    border-color: #b7fbff;
+    box-shadow: 0 0 22px rgba(84, 230, 242, 0.45);
+    outline: none;
+    transform: translateY(-2px);
+}
+
+/* Make keyboard focus visible on ordinary links */
+a:focus-visible {
+    outline: 2px solid var(--cyan);
+    outline-offset: 4px;
+}
+
+/* Style regular text links */
+.intro-panel a:not(.button) {
+    color: var(--cyan);
+    text-underline-offset: 4px;
+}
+
+.intro-panel a:not(.button):hover {
+    color: #b7fbff;
+}
+
+/* Style the page footer */
+.site-footer {
+    padding: 1.5rem 1rem;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+    font-size: 0.7rem;
+    letter-spacing: 0.14em;
+    text-align: center;
+}
+
+/* Adjust spacing and button layout for smaller screens */
+@media (max-width: 600px) {
+    body {
+        font-size: 14px;
+    }
+
+    .site-header {
+        padding: 1.5rem 1rem;
+    }
+
+    main {
+        width: min(100% - 1rem, 900px);
+        margin: 1.5rem auto;
+    }
+
+    .intro-panel {
+        padding: 1.3rem 1rem;
+    }
+
+    .button {
+        display: flex;
+        width: 100%;
+    }
+}
+
+/* Respect visitors who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* Hide the browser's default marker on the START control */
+.start-screen > summary {
+    list-style: none;
+}
+
+.start-screen > summary::-webkit-details-marker {
+    display: none;
+}
+
+/* Center and style the START button */
+.start-button {
+    display: flex;
+    width: fit-content;
+    min-width: 180px;
+    margin: 2rem auto;
+    cursor: pointer;
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    letter-spacing: 0.18em;
+}
+
+/* Hide the START button after the player opens the briefing */
+.start-screen[open] > summary {
+    display: none;
+}
+
+/* Keep the story lines compact and ready to be typed */
+.typewriter-block {
+    max-width: 46ch;
+}
+
+.type-line {
+    width: 0;
+    max-width: 100%;
+    margin: 0.55rem 0;
+    overflow: hidden;
+    border-right: 2px solid var(--cyan);
+    font-size: 0.85rem;
+    white-space: nowrap;
+    animation:
+            typing 1.1s steps(42, end) forwards,
+            cursor-blink 0.6s step-end 2 forwards;
+}
+
+/* Start each line shortly after the previous line */
+.line-1 { animation-delay: 1s, 1s; }
+.line-2 { animation-delay: 1.8s, 1.8s; }
+.line-3 { animation-delay: 3.6s, 3.6s; }
+.line-4 { animation-delay: 5.4s, 5.4s; }
+.line-5 { animation-delay: 7.2s, 7.2s; }
+.line-6 { animation-delay: 9s, 9s; }
+
+/* Reveal the mission goal and link after the story finishes */
+.delayed-content {
+    opacity: 0;
+    animation: fade-in 1.2s ease forwards;
+    animation-delay: 10s;
+}
+
+/* Type each line from left to right */
+@keyframes typing {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 100%;
+    }
+}
+
+/* Blink the cursor briefly, then hide it */
+@keyframes cursor-blink {
+    0%,
+    49% {
+        border-color: var(--cyan);
+    }
+
+    50%,
+    100% {
+        border-color: transparent;
+    }
+}
+
+/* Fade in the final mission details */
+@keyframes fade-in {
+    to {
+        opacity: 1;
+    }
+}
+
+/* Keep the lines readable on narrow screens */
+@media (max-width: 600px) {
+    .type-line {
+        font-size: 0.68rem;
+    }
+}
